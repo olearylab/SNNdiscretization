@@ -2,9 +2,7 @@
 
 Code for
 
-**Towards Reliable Spiking Neural Network Implementation: Trained SNNs Do Not Transfer Across Temporal Discretisations**
-Prakriti Parthasarathy, Thiago B. Burghi and Timothy O'Leary
-Department of Engineering, University of Cambridge
+**Toward reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions**
 
 The scripts train spiking neural networks at two time-steps, test each trained
 network at both, and analyse why the results differ.
@@ -31,8 +29,7 @@ randman/ff.py      randman/rec.py        Randman,    dt = 1 and 0.1 ms
 
 ## Training and cross-dt evaluation
 
-Each file first trains the network for seeds 6, 12, 18, 24 and 30 at each
-time-step and saves one file per run,
+Each file first trains the network for 5 seeds at each time-step and saves one file per run,
 
 ```
 <dataset>_<ff|rec>_<standard|modified>_dt_<dt>_seed_<seed>.pt
@@ -67,8 +64,7 @@ on saved runs.
 ## Training dynamics
 
 `training_dynamics.py` computes, for every saved checkpoint, the test loss,
-accuracy and hidden firing rate per neuron on 512 test samples and the gradient
-norm on one fixed test batch. At five checkpoints spread over training it
+accuracy, hidden firing rate per neuron and gradient norm. At five checkpoints spread over training it
 computes the norm of the Hessian-vector product for 20 random unit directions
 in parameter space.
 
