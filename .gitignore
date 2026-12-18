@@ -1,0 +1,8 @@
+*.pt
+*.npz
+*.h5
+*.h5.gz
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
